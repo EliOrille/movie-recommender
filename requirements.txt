@@ -13,3 +13,4 @@ kagglehub~=0.3.12
 langchain-huggingface
 langchain-chroma
 chromadb
+sentence-transformers
