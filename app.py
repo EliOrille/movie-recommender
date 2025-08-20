@@ -16,12 +16,12 @@ load_dotenv()
 
 movies = pd.read_csv("movies_with_emotions.csv")
 
-loader = TextLoader("../tagged_plot.txt", encoding="utf-8")
-raw_documents = loader.load()
-with open("../tagged_plot.txt", encoding="utf-8") as f:
-    lines = f.read().splitlines()
-
-documents = [Document(page_content=line) for line in lines if line.strip()]
+# loader = TextLoader("../tagged_plot.txt", encoding="utf-8")
+# raw_documents = loader.load()
+# with open("../tagged_plot.txt", encoding="utf-8") as f:
+#     lines = f.read().splitlines()
+#
+# documents = [Document(page_content=line) for line in lines if line.strip()]
 
 embeddings = HuggingFaceEmbeddings(
     model_name="sentence-transformers/all-mpnet-base-v2"
