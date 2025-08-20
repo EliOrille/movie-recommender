@@ -14,7 +14,7 @@ import requests
 
 load_dotenv()
 
-movies = pd.read_csv("../movies_with_emotions.csv")
+movies = pd.read_csv("movies_with_emotions.csv")
 
 loader = TextLoader("../tagged_plot.txt", encoding="utf-8")
 raw_documents = loader.load()
