@@ -28,7 +28,7 @@ embeddings = HuggingFaceEmbeddings(
 )
 
 db_movies = Chroma(
-    persist_directory="chroma_db/content/chroma_db",
+    persist_directory="chroma_db",
     embedding_function=embeddings
 )
 
